@@ -1,6 +1,9 @@
 ## Basic Usage 
 
-**add badge to BottomNavigationItem:** you may add a BadgeItem for different tabs.
+**How to add badge:** 
+* Badge can be coupled with NavigationItem.
+* Each Navigation Item have different Badges.
+* Create a BadgeItem with the required preferences and link it to BottomNavigationItem via setBadgeItem() method
 
 #### Code Snippet Example
 ```java
@@ -14,7 +17,7 @@
                 .addItem(new BottomNavigationItem(R.drawable.ic_home_white_24dp, "Home").setActiveColorResource(R.color.orange).setBadgeItem(numberBadgeItem))
 ```
 
-## Properties
+## Badge Customisation Properties
 
 | Property  | Description | Method  | Values |
 | ------------- | ------------- | ------------- | ------------- |
@@ -24,13 +27,13 @@
 | Border Width | Width of badge around border | setBorderWidth() | int (width in pixels) |
 | Border Color | Badge Border Color  | setBorderColorResource(), setBorderColor() | Resource/ColorCode(String)/Color |
 | Gravity | Position of Badge on the BottomNavigationItem | setGravity() | Gravity.TOP/BOTTOM/LEFT/RIGHT (any combination of these) |
-| Hide On Select | Badge hides on Tab Selection, reappears when it is un-selected | setHideOnSelect() | boolean |
-| Animation Duration | Hide/Show Animation Duration | setAnimationDuration() | int (time in milliseconds) | 
 
-## Animations
+## Badge Behaviour and Animation Features
 
 | Property  | Description | Method  | Values |
 | ------------- | ------------- | ------------- | ------------- |
+| Hide On Select | Badge hides on Tab Selection, reappears when it is un-selected | setHideOnSelect() | boolean |
+| Animation Duration | Hide/Show Animation Duration | setAnimationDuration() | int (time in milliseconds) |
 | Hide | hides with animation | hide() | - |
 | Hide with animation control | hides with/without animation | hide() | boolean (true->animate, false-> don't animate) |
 | UnHide/Show | un-hides with animation | show() | - |
