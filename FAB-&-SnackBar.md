@@ -1,8 +1,10 @@
-#Sync Bottom Navigation Bar with FAB and SnackBar.
-Bottom Navigation Bar can sync with FAB and SnackBar.
+#Sync Bottom Navigation Bar with SnackBar.
+Bottom Navigation automatically syncs with snackBar without any code.
+#Sync Bottom Navigation Bar with FAB.
+Bottom Navigation Bar can sync with FAB.
 ##Setup
 * Both FAB and BottomNavigationBar Should be in Same Coordinator Layout.
-* Link all three components using setFab() Method on bottomNavigationBar
+* Link all both components using setFab() Method on bottomNavigationBar
 
 **Code Snippet**
 ```java
