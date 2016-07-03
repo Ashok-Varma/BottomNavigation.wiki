@@ -1,5 +1,3 @@
-# Usage
-
 ## Basic setup
 
 **in your activity xml :**
