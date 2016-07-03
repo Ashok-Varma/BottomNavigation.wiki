@@ -1,4 +1,12 @@
-If you FAB in-sync with bottomNavigationBar. Both Should be in Same Coordinator Layout and use this method to sync both
+#Sync FAB with Bottom Navigation Bar and snackBar.
+Bottom Navigation Bar can sync with FAB and SnackBar.
+##Setup
+* Both FAB and BottomNavigationBar Should be in Same Coordinator Layout.
+* Link all three components using setFab() Method on bottomNavigationBar
+
+**Code Snippet**
 ```java
-bottomNavigationBar.setFab(fabHome);
+    FloatingActionButton fabHome = (FloatingActionButton) findViewById(R.id.fab_home);
+    BottomNavigationBar bottomNavigationBar = (BottomNavigationBar) findViewById(R.id.bnb);
+    bottomNavigationBar.setFab(fabHome);
 ```
