@@ -6,7 +6,7 @@ Bottom Navigation Bar can sync with FAB and SnackBar.
 
 **Code Snippet**
 ```java
-    FloatingActionButton fabHome = (FloatingActionButton) findViewById(R.id.fab_home);
-    BottomNavigationBar bottomNavigationBar = (BottomNavigationBar) findViewById(R.id.bnb);
-    bottomNavigationBar.setFab(fabHome);
+FloatingActionButton fabHome = (FloatingActionButton) findViewById(R.id.fab_home);
+BottomNavigationBar bottomNavigationBar = (BottomNavigationBar) findViewById(R.id.bnb);
+bottomNavigationBar.setFab(fabHome);
 ```
