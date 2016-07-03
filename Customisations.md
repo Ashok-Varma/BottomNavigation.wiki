@@ -68,3 +68,11 @@ Methods: `setActiveColor, setInActiveColor, setBarBackgroundColor` Value: Color 
                 .addItem(new BottomNavigationItem(R.drawable.ic_videogame_asset_white_24dp, "Games").setActiveColor(R.color.grey))
 ```
 if you didn't set active/in-active colors for the BottomNavigationItem then these will inherited from BottomNavigationBar active/in-active colors respectively
+
+### 5. BottomNavigationItem Icon Customisations
+If changing color isn't enough to differentiate between Active and In-Active Icon. This method allows to set different Icons for active and Inactive Colors.
+
+#### Code Snippet Example
+```java
+        new BottomNavigationItem(R.drawable.ic_home_white_24dp, "Home").setInactiveIcon(R.drawable.ic_home_black)
+```
