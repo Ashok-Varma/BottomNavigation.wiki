@@ -1,4 +1,4 @@
-#Sync Bottom Navigation Bar with FAB and snackBar.
+#Sync Bottom Navigation Bar with FAB and SnackBar.
 Bottom Navigation Bar can sync with FAB and SnackBar.
 ##Setup
 * Both FAB and BottomNavigationBar Should be in Same Coordinator Layout.
