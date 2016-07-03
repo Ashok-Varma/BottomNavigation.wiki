@@ -2,7 +2,7 @@
 BottomNavigatinoBar can be hidden/un-hidden at any point of time via Code.
 ```java
 bottomNavigationBar.hide();
-bottomNavigationBar.unHide();
+bottomNavigationBar.show();
 ```
 
 ##Auto - Hide
