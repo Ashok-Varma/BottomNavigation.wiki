@@ -32,6 +32,9 @@
 | Property  | Description | Method  | Values |
 | ------------- | ------------- | ------------- | ------------- |
 | Hide | hides with animation | hide() | - |
+| Hide with animation control | hides with/without animation | hide() | boolean (true->animate, false-> don't animate) |
 | UnHide/Show | un-hides with animation | show() | - |
+| UnHide/Show with animation control | un-hides with/without animation | show() | boolean (true->animate, false-> don't animate) |
+| Toggle | toggles badge between hide/show with animation | toggle() | - |
+| Toggle with animation control | toggles badge between hide/show with/without animation | toggle() | boolean (true->animate, false-> don't animate) |
 | Is Hidden | returns if the badge is hidden | isHidden() | boolean |
-| Toggle | toggles badge between hide/show | toggle() | - |
