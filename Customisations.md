@@ -69,7 +69,14 @@ Methods: `setActiveColor, setInActiveColor, setBarBackgroundColor` Value: Color 
 ```
 if you didn't set active/in-active colors for the BottomNavigationItem then these will inherited from BottomNavigationBar active/in-active colors respectively
 
-### 5. BottomNavigationItem Icon Customisations
+### 5. Elevation
+Attribute: `bnbElevation` 
+
+You can set elevation to `0dp` if you don't want a shadow or plan to draw your own.
+
+**Default elevation:** `8dp`  
+
+### 6. BottomNavigationItem Icon Customisations
 If changing color isn't enough to differentiate between Active and In-Active Icon. This method allows to set different Icons for active and Inactive Colors.
 
 #### Code Snippet Example
