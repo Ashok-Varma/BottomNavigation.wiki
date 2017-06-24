@@ -3,7 +3,7 @@
 2. [Customisations](https://github.com/Ashok-Varma/BottomNavigation/wiki/Customisations)
 3. [Behaviour & Animations](https://github.com/Ashok-Varma/BottomNavigation/wiki/Behaviour-and-Animations-Settings)
 4. [Badges](https://github.com/Ashok-Varma/BottomNavigation/wiki/Badges)
-5. [FAB & SnackBar](https://github.com/Ashok-Varma/BottomNavigation/wiki/FAB-&-SnackBar)
+5. [FAB & SnackBar](https://github.com/Ashok-Varma/BottomNavigation/wiki/Migration-from-v1-to-v2)
 
 
 -> [Migration from V1 to V2](https://github.com/Ashok-Varma/BottomNavigation/wiki/Migration-1-2)
