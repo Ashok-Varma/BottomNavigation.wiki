@@ -1,9 +1,8 @@
 # Documentation
-1. [Usage](https://github.com/Ashok-Varma/BottomNavigation/wiki/Usage)
-2. [Customisations](https://github.com/Ashok-Varma/BottomNavigation/wiki/Customisations)
-3. [Behaviour & Animations](https://github.com/Ashok-Varma/BottomNavigation/wiki/Behaviour-and-Animations-Settings)
-4. [Badges](https://github.com/Ashok-Varma/BottomNavigation/wiki/Badges)
-5. [FAB & SnackBar](https://github.com/Ashok-Varma/BottomNavigation/wiki/Migration-from-v1-to-v2)
+1. [Customisations](https://github.com/Ashok-Varma/BottomNavigation/wiki/Customisations)
+2. [Behaviour & Animations](https://github.com/Ashok-Varma/BottomNavigation/wiki/Behaviour-and-Animations-Settings)
+3. [Badges](https://github.com/Ashok-Varma/BottomNavigation/wiki/Badges)
+4. [FAB & SnackBar](https://github.com/Ashok-Varma/BottomNavigation/wiki/Migration-from-v1-to-v2)
 
 ### Footer
 * [Change Log] (https://github.com/Ashok-Varma/BottomNavigation/wiki/ChangeLog)
