@@ -11,23 +11,36 @@
 * ShapeBadgeItem
 
 #### Code Snippet Example
+simple code
 ```java
-        TextBadgeItem numberBadgeItem = new TextBadgeItem()
+TextBadgeItem numberBadgeItem = new TextBadgeItem();
+ShapeBadgeItem shapeBadgeItem = new ShapeBadgeItem();
+bottomNavigationBar
+                .addItem(new BottomNavigationItem(R.drawable.ic_home_white_24dp, "Home").setActiveColorResource(R.color.orange).setBadgeItem(numberBadgeItem))
+
+bottomNavigationBar
+                .addItem(new BottomNavigationItem(R.drawable.ic_home_white_24dp, "Home").setActiveColorResource(R.color.orange).setBadgeItem(shapeBadgeItem))
+
+numberBadgeItem.setText("")// whenever you need to update code
+```
+You can customise both heavily depending on your needs check customisations in the below section.
+```java
+TextBadgeItem numberBadgeItem = new TextBadgeItem()
                 .setBorderWidth(4)
                 .setBackgroundColorResource(R.color.blue)
                 .setText("" + lastSelectedPosition)
                 .setHideOnSelect(autoHide.isChecked());
 
-        ShapeBadgeItem shapeBadgeItem = new ShapeBadgeItem()
+ShapeBadgeItem shapeBadgeItem = new ShapeBadgeItem()
                 .setShape(ShapeBadgeItem.SHAPE_STAR_5_VERTICES)
                 .setShapeColorResource(R.color.teal)
                 .setGravity(Gravity.TOP | Gravity.END)
                 .setHideOnSelect(autoHide.isChecked());
 
-     bottomNavigationBar
+bottomNavigationBar
                 .addItem(new BottomNavigationItem(R.drawable.ic_home_white_24dp, "Home").setActiveColorResource(R.color.orange).setBadgeItem(numberBadgeItem))
 
-     bottomNavigationBar
+bottomNavigationBar
                 .addItem(new BottomNavigationItem(R.drawable.ic_home_white_24dp, "Home").setActiveColorResource(R.color.orange).setBadgeItem(shapeBadgeItem))
 ```
 
