@@ -5,6 +5,9 @@
 4. [Badges](https://github.com/Ashok-Varma/BottomNavigation/wiki/Badges)
 5. [FAB & SnackBar](https://github.com/Ashok-Varma/BottomNavigation/wiki/FAB-&-SnackBar)
 
+
+-> [Migration from V1 to V2](https://github.com/Ashok-Varma/BottomNavigation/wiki/Migration-1-2)
+
 ### Footer
 * [Change Log] (https://github.com/Ashok-Varma/BottomNavigation/wiki/ChangeLog)
 * [Demo App] (https://play.google.com/store/apps/details?id=com.ashokvarma.bottomnavigation.sample)
