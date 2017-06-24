@@ -6,7 +6,7 @@
 5. [FAB & SnackBar](https://github.com/Ashok-Varma/BottomNavigation/wiki/Migration-from-v1-to-v2)
 
 
--> [Migration from V1 to V2](https://github.com/Ashok-Varma/BottomNavigation/wiki/Migration-1-2)
+-> [Migration from V1 to V2](https://github.com/Ashok-Varma/BottomNavigation/wiki/Migration-from-v1-to-v2)
 
 ### Footer
 * [Change Log] (https://github.com/Ashok-Varma/BottomNavigation/wiki/ChangeLog)
