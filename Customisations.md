@@ -5,12 +5,12 @@
 | BACKGROUND_STYLE_STATIC | <img src="https://raw.githubusercontent.com/Ashok-Varma/BottomNavigation/master/fixed_static.gif" width="320" height="50" /> | <img src="https://raw.githubusercontent.com/Ashok-Varma/BottomNavigation/master/shift_static.gif" width="320" height="50" /> |
 | BACKGROUND_STYLE_RIPPLE | <img src="https://raw.githubusercontent.com/Ashok-Varma/BottomNavigation/master/fixed_ripple.gif" width="320" height="50" /> | <img src="https://raw.githubusercontent.com/Ashok-Varma/BottomNavigation/master/shift_ripple.gif" width="320" height="50" /> |
 
-MODE_FIXED_NO_TITLE => MODE_FIXED without title (bottom text)
-MODE_SHIFTING_NO_TITLe => MODE_SHIFTING without title (bottom text)
+#### MODE_FIXED_NO_TITLE => MODE_FIXED without title (bottom text)
+#### MODE_SHIFTING_NO_TITLE => MODE_SHIFTING without title (bottom text)
 
 ### 1. Modes
-Attribute: `bnbMode` Values: `mode_default, mode_fixed, mode_shifting`  
-Method: `setMode()`  Values:`MODE_DEFAULT, MODE_FIXED, MODE_SHIFTING`  
+Attribute: `bnbMode` Values: `mode_default, mode_fixed, mode_shifting, mode_fixed_no_title, mode_shifting_no_title`  
+Method: `setMode()`  Values:`MODE_DEFAULT, MODE_FIXED, MODE_SHIFTING, MODE_FIXED_NO_TITLE, MODE_SHIFTING_NO_TITLE`  
 
 #### Code Snippet Example
 **to set mode :**		
