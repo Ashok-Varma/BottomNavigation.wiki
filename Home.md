@@ -27,6 +27,7 @@ bottomNavigationBar
                 .addItem(new BottomNavigationItem(R.drawable.ic_music_note_white_24dp, "Music"))
                 .addItem(new BottomNavigationItem(R.drawable.ic_tv_white_24dp, "Movies & TV"))
                 .addItem(new BottomNavigationItem(R.drawable.ic_videogame_asset_white_24dp, "Games"))
+                .setFirstSelectedPosition(0)
                 .initialise();
 ```
 
